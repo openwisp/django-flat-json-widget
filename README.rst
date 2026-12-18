@@ -1,33 +1,25 @@
 django-flat-json-widget
 =======================
 
-.. image:: https://github.com/openwisp/django-flat-json-widget/workflows/Django%20Flat%20JSON%20Widget%20CI%20Build/badge.svg?branch=master
-    :target: https://github.com/openwisp/openwisp-controller/actions?query=workflow%3A%22Django%20Flat%20JSON%20Widget%20CI%20Build%22
+.. image:: https://github.com/openwisp/django-flat-json-widget/actions/workflows/ci.yml/badge.svg
+    :target: https://github.com/openwisp/django-flat-json-widget/actions/workflows/ci.yml
     :alt: CI build status
 
 .. image:: https://coveralls.io/repos/openwisp/django-flat-json-widget/badge.svg
     :target: https://coveralls.io/r/openwisp/django-flat-json-widget
     :alt: Test Coverage
 
-.. image:: https://img.shields.io/librariesio/release/github/openwisp/django-flat-json-widget
-    :target: https://libraries.io/github/openwisp/django-flat-json-widget#repository_dependencies
-    :alt: Dependency monitoring
-
 .. image:: https://img.shields.io/gitter/room/nwjs/nw.js.svg
     :target: https://gitter.im/openwisp/general
     :alt: Chat
 
 .. image:: https://badge.fury.io/py/django-flat-json-widget.svg
-    :target: http://badge.fury.io/py/django-flat-json-widget
+    :target: https://pypi.org/project/django-flat-json-widget/
     :alt: Pypi Version
 
 .. image:: https://pepy.tech/badge/django-flat-json-widget
     :target: https://pepy.tech/project/django-flat-json-widget
     :alt: Downloads
-
-.. image:: https://img.shields.io/badge/code%20style-black-000000.svg
-    :target: https://pypi.org/project/black/
-    :alt: code style: black
 
 .. image:: https://raw.githubusercontent.com/openwisp/django-flat-json-widget/master/docs/django-flat-json-widget-demo.gif
     :target: https://github.com/openwisp/django-flat-json-widget/tree/master/docs/django-flat-json-widget-demo.gif
